@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sjutils"
+version = "0.1.0"
+description = "A collection of useful Python utilities"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [
+    { name = "Hiruja Edurapola" }
+]
+keywords = ["utilities", "python", "tools"]
+
+[project.urls]
+Homepage = "https://hirujaedurapola.com"
+Repository = "https://github.com/YOUR_USERNAME/sjutils"
