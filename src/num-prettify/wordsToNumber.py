@@ -43,6 +43,14 @@ dictionary = {
     "duodecillion": 1000000000000000000000000000000000000000000000,
 }
 
+def toNumberExternal(words):
+    try:
+        words = words.lower().replace("-", " ")
+        words = words.replace(" and ", " ")
+        words = words.replace(",", "")
+        return toNumber(words)
+    except Exception as e:
+        raise ValueError(f"Error converting words to number: {e}")
 
 def toNumber(words):
     """ Converts a number in words to its numerical representation.
@@ -82,4 +90,10 @@ for testCase in toWordsTestCases:
 
 for testCase in testCases:
     result = toNumber(testCase)
+    print(f"{testCase} -> {result}")
+
+newTestCases = ["one hundred forty-one", "one thousand", "one thousand five hundred", "one hundred two thousand three hundred", "twenty-five million five hundred seventy thousand", "one hundred ninety-nine thousand seven hundred ninety-nine", "three hundred fifty-three million five hundred forty thousand", "ten billion four hundred fifty-six thousand", "forty-eight trillion nine hundred fifty-five billion twenty-one million six hundred seventy thousand"]
+
+for testCase in newTestCases:
+    result = toNumberExternal(testCase)
     print(f"{testCase} -> {result}")
