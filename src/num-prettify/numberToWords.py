@@ -34,6 +34,9 @@ from numpy import number
 from extra import formatNumber
 
 def toWords(number):
+    """
+    Converts a number into its word representation."""
+
     if not isinstance(number, (int, float)):
         raise ValueError("Input must be an integer or float.")
     else:

@@ -1,10 +1,19 @@
 def noRoundingPrettify(number):
+    """ Prettifies a number without rounding off the last digits."""
     return prettify(number, roundOff=False)
 
 def noZeroesPrettify(number):
+    """ Prettifies a number without trailing zeroes."""
     return prettify(number, zeroes=False)
 
 def prettify(number, roundOff=True, zeroes=True):
+    """
+    Prettifies a number by converting it into a more readable format with suffixes like K, M, B, and T. It also allows for rounding off and removing trailing zeroes.
+    Args:
+        number (int or float): The number to prettify. (1345 -> 1.3K, 2000 -> 2.0K) | Required
+        roundOff (bool): Whether to round off the number. (1345 -> 1.345K) | Not Required, default is True
+        zeroes (bool): Whether to remove trailing zeroes. (2000 -> 2K) | Not Required, default is True
+    """
 
     if not isinstance(number, (int, float)):
         raise ValueError("Input must be an integer or float.")

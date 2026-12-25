@@ -1,6 +1,12 @@
 from general import prettify
 
 def prettifyWithWords(number, roundOff=True, zeroes=True):
+    """ Prettifies a number by converting it into a more readable format with suffixes like K, M, B, and T. It also allows for rounding off and removing trailing zeroes.
+    Args:
+        number (int or float): The number to prettify. (1345 -> 1.3K, 2000 -> 2.0 Thousand) | Required
+        roundOff (bool): Whether to round off the number. (1345 -> 1.345 Thousand) | Not Required, default is True
+        zeroes (bool): Whether to remove trailing zeroes. (2000 -> 2 Thousand) | Not Required, default is True
+    """
     prettifiedNumber = prettify(number, roundOff, zeroes)
     if prettifiedNumber.endswith("K"):
         return prettifiedNumber[:-1] + " Thousand"
@@ -14,6 +20,7 @@ def prettifyWithWords(number, roundOff=True, zeroes=True):
         return prettifiedNumber
 
 def formatNumber(number):
+    """ Formats a number by adding commas as place separators. """
     if not isinstance(number, (int, float)):
         raise ValueError("Input must be an integer or float.")
 
