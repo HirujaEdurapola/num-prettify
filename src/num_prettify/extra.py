@@ -1,4 +1,4 @@
-from general import prettify
+from .general import prettify
 
 def prettifyWithWords(number, roundOff=True, zeroes=True):
     """ Prettifies a number by converting it into a more readable format with suffixes like K, M, B, and T. It also allows for rounding off and removing trailing zeroes.

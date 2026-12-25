@@ -29,9 +29,7 @@ dictionary = {
     90: "ninety",
 }
 
-from numpy import number
-
-from extra import formatNumber
+from .extra import formatNumber
 
 def toWords(number):
     """
