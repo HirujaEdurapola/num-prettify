@@ -4,16 +4,19 @@ build-backend = "hatchling.build"
 
 [project]
 name = "num-prettify"
-version = "0.1.0"
+version = "1.0.1"
 description = "Prettify numbers in Python"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.12"
 license = "MIT"
 authors = [
     { name = "Hiruja Edurapola" }
 ]
-keywords = ["utilities", "python", "math", "numbers", "prettify"]
+keywords = ["utilities", "readable", "math", "numbers", "prettify"]
 
 [project.urls]
 Homepage = "https://hirujaedurapola.com"
 Repository = "https://github.com/HirujaEdurapola/num-prettify"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/num_prettify"]
