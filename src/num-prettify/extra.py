@@ -13,6 +13,25 @@ def prettifyWithWords(number, roundOff=True, zeroes=True):
     else:
         return prettifiedNumber
 
+def formatNumber(number):
+    if not isinstance(number, (int, float)):
+        raise ValueError("Input must be an integer or float.")
+
+    else:
+        numberString = str(number)
+        length = len(numberString)
+
+        if length <= 3:
+            return numberString
+        else:
+            # Split the number into groups of three digits from the right
+            groups = []
+            while length > 3:
+                groups.append(numberString[length - 3:length])
+                length -= 3
+            groups.append(numberString[0:length])
+            return ','.join(reversed(groups))
+
 testCases = [100, 1000, 1500, 102300, 25570000, 199799, 353540000, 10004560000, 48955021670000]
 for testCase in testCases:
-    print(f"{testCase} -> {prettifyWithWords(testCase)}")
+    print(f"{testCase} -> {formatNumber(testCase)}")
