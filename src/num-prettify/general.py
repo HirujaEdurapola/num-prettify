@@ -66,16 +66,3 @@ def calculateLastDigit(number, roundOff, zeroes):
         finalDigit = "." + str(finalDigit)
 
     return finalDigit
-
-testCases = [100, 1000, 1500, 102300, 25570000, 199799, 353540000, 10004560000, 48955021670000]
-nonRoundedTestCases = [100, 1000, 1500, 102300, 25570000, 199799, 353040000, 1794560000, 49550216790000]
-zeroesTestCases = [100, 1000, 1500, 102300, 25570000, 199799, 353040000, 1794560000, 49550216790000]
-
-for testCase in testCases:
-    print(f"{testCase} -> {prettify(testCase)}")
-
-for testCase in nonRoundedTestCases:
-    print(f"{testCase} -> {noRoundingPrettify(testCase)}")
-
-for testCase in zeroesTestCases:
-    print(f"{testCase} -> {noZeroesPrettify(testCase)}")

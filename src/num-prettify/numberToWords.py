@@ -35,7 +35,7 @@ from extra import formatNumber
 
 def toWords(number):
     """
-    Converts a number into its word representation."""
+    Converts a number into its word representation. Supports numbers up to decillions."""
 
     if not isinstance(number, (int, float)):
         raise ValueError("Input must be an integer or float.")

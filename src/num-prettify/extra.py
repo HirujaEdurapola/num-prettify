@@ -38,5 +38,3 @@ def formatNumber(number):
                 length -= 3
             groups.append(numberString[0:length])
             return ','.join(reversed(groups))
-
-print(formatNumber("1234567890"))  # Output: 1,234,567,890

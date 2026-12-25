@@ -83,10 +83,3 @@ def toNumbers(words):
             current += value
 
     return total + current
-
-
-newTestCases = ["one hundred forty-one", "one thousand", "one thousand five hundred", "one hundred two thousand three hundred", "twenty-five million five hundred seventy thousand", "one hundred ninety-nine thousand seven hundred ninety-nine", "three hundred fifty-three million five hundred forty thousand", "ten billion four hundred fifty-six thousand", "forty-eight trillion nine hundred fifty-five billion twenty-one million six hundred seventy thousand"]
-
-for testCase in newTestCases:
-    result = toNumbers(testCase)
-    print(f"{testCase} -> {result}")
