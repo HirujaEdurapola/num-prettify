@@ -34,4 +34,52 @@ dictionary = {
     "trillion": 1000000000000,
     "quadrillion": 1000000000000000,
     "quintillion": 1000000000000000000,
+    "sextillion": 1000000000000000000000,
+    "septillion": 1000000000000000000000000,
+    "octillion": 1000000000000000000000000000,
+    "nonillion": 1000000000000000000000000000000,
+    "decillion": 1000000000000000000000000000000000,
+    "undecillion": 1000000000000000000000000000000000000000,
+    "duodecillion": 1000000000000000000000000000000000000000000000,
 }
+
+
+def toNumber(words):
+    """ Converts a number in words to its numerical representation.
+    Args:
+        words (str): The number in words. (e.g., "one thousand two hundred thirty-four") | Required
+    """
+    words = words.lower().replace("-", " ").split()
+    total = 0
+    current = 0
+
+    for word in words:
+        if word not in dictionary:
+            raise ValueError(f"Invalid word: {word}")
+
+        value = dictionary[word]
+
+        if value == 100:
+            current *= value
+        elif value >= 1000:
+            total += current * value
+            current = 0
+        else:
+            current += value
+
+    return total + current
+
+
+
+from numberToWords import toWords
+toWordsTestCases = [141, 1000, 1500, 102300, 25570000, 199799, 353540000, 10004560000, 48955021670000]
+testCases = []
+
+for testCase in toWordsTestCases:
+    result = toWords(testCase)
+    testCases.append(result)
+    print(f"{testCase} -> {(result)}")
+
+for testCase in testCases:
+    result = toNumber(testCase)
+    print(f"{testCase} -> {result}")
