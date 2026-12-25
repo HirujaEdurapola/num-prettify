@@ -3,3 +3,5 @@ src/num-prettify/__pycache__/*
 dist/*
 test-env/*
 num_prettify-1.0.1.dist-info/*
+publish.bat
+test.bat

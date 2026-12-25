@@ -3,4 +3,4 @@ from .extra import prettifyWithWords, formatNumber
 from .wordsToNumber import toNumbers
 from .numberToWords import toWords
 
-__version__ = "1.0.4"
+__version__ = "1.0.5"

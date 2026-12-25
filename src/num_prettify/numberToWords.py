@@ -228,7 +228,3 @@ def units(number):
                 return dictionary[hundreds] + " hundred"
             else:
                 return dictionary[hundreds] + " hundred " + units(remainder)
-
-testCases = [0, 5, 9, 18, 23, 45, 67, 89, 100, 123, 456, 789, 1000, 1234, 5678, 91011, 123456, 789012, 3456789, 12345678, 987654321]
-for testCase in testCases:
-    print(f"{testCase} -> {toWords(testCase)}")
