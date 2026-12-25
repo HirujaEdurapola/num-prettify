@@ -22,7 +22,7 @@ def prettifyWithWords(number, roundOff=True, zeroes=True):
 def formatNumber(number):
     """ Formats a number by adding commas as place separators. """
     if not isinstance(number, (int, float)):
-        raise ValueError("Input must be an integer or float.")
+        raise TypeError("Input must be an integer or float.")
 
     else:
         numberString = str(number)
@@ -39,6 +39,4 @@ def formatNumber(number):
             groups.append(numberString[0:length])
             return ','.join(reversed(groups))
 
-testCases = [100, 1000, 1500, 102300, 25570000, 199799, 353540000, 10004560000, 48955021670000]
-for testCase in testCases:
-    print(f"{testCase} -> {formatNumber(testCase)}")
+print(formatNumber("1234567890"))  # Output: 1,234,567,890

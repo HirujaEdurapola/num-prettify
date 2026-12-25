@@ -16,7 +16,7 @@ def prettify(number, roundOff=True, zeroes=True):
     """
 
     if not isinstance(number, (int, float)):
-        raise ValueError("Input must be an integer or float.")
+        raise TypeError("Input must be an integer or float.")
 
     else:
         numberString = str(number)
