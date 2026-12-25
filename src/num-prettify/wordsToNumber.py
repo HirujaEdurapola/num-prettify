@@ -44,20 +44,24 @@ dictionary = {
 }
 
 def toNumbersExternal(words):
+
     try:
         words = words.lower().replace("-", " ")
         words = words.replace(" and ", " ")
         words = words.replace(",", "")
-        return toNumbers(words)
+        return words
     except Exception as e:
         raise ValueError(f"Error converting words to number: {e}")
 
+    
+
 def toNumbers(words):
-    """ Converts a number in words to its numerical representation.
+    """ Converts a number in words to its numerical representation. Supports numbers up to duodecillion (10^36).
     Args:
         words (str): The number in words. (e.g., "one thousand two hundred thirty-four") | Required
-        WARNING: Only supports worded-numbers converted by num-prettify's `toWords` function. It may not work with other worded-numbers.
     """
+
+    words = toNumbersExternal(words)
 
     
     words = words.lower().split()
@@ -80,21 +84,6 @@ def toNumbers(words):
 
     return total + current
 
-
-
-
-from numberToWords import toWords
-toWordsTestCases = [141, 1000, 1500, 102300, 25570000, 199799, 353540000, 10004560000, 48955021670000]
-testCases = []
-
-for testCase in toWordsTestCases:
-    result = toWords(testCase)
-    testCases.append(result)
-    print(f"{testCase} -> {(result)}")
-
-for testCase in testCases:
-    result = toNumbers(testCase)
-    print(f"{testCase} -> {result}")
 
 newTestCases = ["one hundred forty-one", "one thousand", "one thousand five hundred", "one hundred two thousand three hundred", "twenty-five million five hundred seventy thousand", "one hundred ninety-nine thousand seven hundred ninety-nine", "three hundred fifty-three million five hundred forty thousand", "ten billion four hundred fifty-six thousand", "forty-eight trillion nine hundred fifty-five billion twenty-one million six hundred seventy thousand"]
 
