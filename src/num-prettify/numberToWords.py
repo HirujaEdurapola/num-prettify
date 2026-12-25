@@ -58,6 +58,161 @@ def toWords(number):
             if int(groups[2]) != 0:
                 finalNumber += " " + units(int(groups[2]))
             return f"{finalNumber}"
+        elif numGroups == 4:
+            finalNumber = units(int(groups[0])) + " billion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " million"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " thousand"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3]))
+            return f"{finalNumber}"
+        elif numGroups == 5:
+            finalNumber = units(int(groups[0])) + " trillion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " billion"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " million"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3])) + " thousand"
+            if int(groups[4]) != 0:
+                finalNumber += " " + units(int(groups[4]))
+            return f"{finalNumber}"
+        elif numGroups == 6:
+            finalNumber = units(int(groups[0])) + " quadrillion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " trillion"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " billion"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3])) + " million"
+            if int(groups[4]) != 0:
+                finalNumber += " " + units(int(groups[4])) + " thousand"
+            if int(groups[5]) != 0:
+                finalNumber += " " + units(int(groups[5]))
+            return f"{finalNumber}"
+        elif numGroups == 7:
+            finalNumber = units(int(groups[0])) + " quintillion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " quadrillion"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " trillion"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3])) + " billion"
+            if int(groups[4]) != 0:
+                finalNumber += " " + units(int(groups[4])) + " million"
+            if int(groups[5]) != 0:
+                finalNumber += " " + units(int(groups[5])) + " thousand"
+            if int(groups[6]) != 0:
+                finalNumber += " " + units(int(groups[6]))
+            return f"{finalNumber}"
+        elif numGroups == 8:
+            finalNumber = units(int(groups[0])) + " sextillion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " quintillion"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " quadrillion"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3])) + " trillion"
+            if int(groups[4]) != 0:
+                finalNumber += " " + units(int(groups[4])) + " billion"
+            if int(groups[5]) != 0:
+                finalNumber += " " + units(int(groups[5])) + " million"
+            if int(groups[6]) != 0:
+                finalNumber += " " + units(int(groups[6])) + " thousand"
+            if int(groups[7]) != 0:
+                finalNumber += " " + units(int(groups[7]))
+            return f"{finalNumber}"
+        elif numGroups == 9:
+            finalNumber = units(int(groups[0])) + " septillion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " sextillion"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " quintillion"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3])) + " quadrillion"
+            if int(groups[4]) != 0:
+                finalNumber += " " + units(int(groups[4])) + " trillion"
+            if int(groups[5]) != 0:
+                finalNumber += " " + units(int(groups[5])) + " billion"
+            if int(groups[6]) != 0:
+                finalNumber += " " + units(int(groups[6])) + " million"
+            if int(groups[7]) != 0:
+                finalNumber += " " + units(int(groups[7])) + " thousand"
+            if int(groups[8]) != 0:
+                finalNumber += " " + units(int(groups[8]))
+            return f"{finalNumber}"
+        elif numGroups == 10:
+            finalNumber = units(int(groups[0])) + " octillion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " septillion"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " sextillion"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3])) + " quintillion"
+            if int(groups[4]) != 0:
+                finalNumber += " " + units(int(groups[4])) + " quadrillion"
+            if int(groups[5]) != 0:
+                finalNumber += " " + units(int(groups[5])) + " trillion"
+            if int(groups[6]) != 0:
+                finalNumber += " " + units(int(groups[6])) + " billion"
+            if int(groups[7]) != 0:
+                finalNumber += " " + units(int(groups[7])) + " million"
+            if int(groups[8]) != 0:
+                finalNumber += " " + units(int(groups[8])) + " thousand"
+            if int(groups[9]) != 0:
+                finalNumber += " " + units(int(groups[9]))
+            return f"{finalNumber}"
+        elif numGroups == 11:
+            finalNumber = units(int(groups[0])) + " nonillion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " octillion"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " septillion"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3])) + " sextillion"
+            if int(groups[4]) != 0:
+                finalNumber += " " + units(int(groups[4])) + " quintillion"
+            if int(groups[5]) != 0:
+                finalNumber += " " + units(int(groups[5])) + " quadrillion"
+            if int(groups[6]) != 0:
+                finalNumber += " " + units(int(groups[6])) + " trillion"
+            if int(groups[7]) != 0:
+                finalNumber += " " + units(int(groups[7])) + " billion"
+            if int(groups[8]) != 0:
+                finalNumber += " " + units(int(groups[8])) + " million"
+            if int(groups[9]) != 0:
+                finalNumber += " " + units(int(groups[9])) + " thousand"
+            if int(groups[10]) != 0:
+                finalNumber += " " + units(int(groups[10]))
+            return f"{finalNumber}"
+        elif numGroups == 12:
+            finalNumber = units(int(groups[0])) + " decillion"
+            if int(groups[1]) != 0:
+                finalNumber += " " + units(int(groups[1])) + " nonillion"
+            if int(groups[2]) != 0:
+                finalNumber += " " + units(int(groups[2])) + " octillion"
+            if int(groups[3]) != 0:
+                finalNumber += " " + units(int(groups[3])) + " septillion"
+            if int(groups[4]) != 0:
+                finalNumber += " " + units(int(groups[4])) + " sextillion"
+            if int(groups[5]) != 0:
+                finalNumber += " " + units(int(groups[5])) + " quintillion"
+            if int(groups[6]) != 0:
+                finalNumber += " " + units(int(groups[6])) + " quadrillion"
+            if int(groups[7]) != 0:
+                finalNumber += " " + units(int(groups[7])) + " trillion"
+            if int(groups[8]) != 0:
+                finalNumber += " " + units(int(groups[8])) + " billion"
+            if int(groups[9]) != 0:
+                finalNumber += " " + units(int(groups[9])) + " million"
+            if int(groups[10]) != 0:
+                finalNumber += " " + units(int(groups[10])) + " thousand"
+            if int(groups[11]) != 0:
+                finalNumber += " " + units(int(groups[11]))
+            return f"{finalNumber}"
+        elif numGroups > 12:
+            raise ValueError("Number is too large to convert to words.")
 
 def units(number):
     if number in dictionary:
