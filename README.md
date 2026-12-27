@@ -12,7 +12,7 @@ A lightweight Python utility package for making numbers easier to read and conve
 - Add comma separators to numbers
 - Convert integers to English words through Decillion
 - Convert English number words to integers through Duodecillion
-- Supports Python 3.12 and newer
+- Supports Python 3 and newer
 
 ## Installation
 
