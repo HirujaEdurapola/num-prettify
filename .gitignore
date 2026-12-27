@@ -5,3 +5,4 @@ test-env/*
 num_prettify-1.0.1.dist-info/*
 publish.bat
 test.bat
+.env
