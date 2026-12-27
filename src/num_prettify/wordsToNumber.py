@@ -51,7 +51,10 @@ def toNumbersExternal(words):
         words = words.replace(",", "")
         return words
     except Exception as e:
-        raise ValueError(f"Error converting words to number: {e}")
+        if not isinstance(words, str):
+            raise TypeError("Input must be a string.")
+        else:
+            raise ValueError(f"Error converting words to number: {e}")
 
     
 
@@ -68,6 +71,10 @@ def toNumbers(words):
     total = 0
     current = 0
 
+    isNegative = words[0] == "negative"
+    if isNegative:
+        words = words[1:]
+
     for word in words:
         if word not in dictionary:
             raise ValueError(f"Invalid word: {word}")
@@ -82,4 +89,7 @@ def toNumbers(words):
         else:
             current += value
 
-    return total + current
+    if isNegative:
+        return -(total + current)
+    else:
+        return total + current

@@ -38,6 +38,11 @@ def toWords(number):
     if not isinstance(number, (int, float)):
         raise ValueError("Input must be an integer or float.")
     else:
+        isNegative = number < 0
+        if isNegative:
+            number = abs(number)
+            return "negative " + toWords(number)
+
         formattedNumber = formatNumber(number)
         groups = formattedNumber.split(",")
         numGroups = len(groups)
